@@ -49,7 +49,7 @@
     "undici": "^8.13.1"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.2.3",
     "@eslint/js": "^10.0.1",
     "@tsconfig/node16": "^16.1.10",
